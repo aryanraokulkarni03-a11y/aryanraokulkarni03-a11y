@@ -10,12 +10,12 @@ My first paying customers used **CylinderCheck** to plan LPG refills. It reached
 
 | Project | What to look for |
 | --- | --- |
-| [CylinderCheck](https://github.com/aryanraokulkarni03-a11y/cylindercheck) | How booking dates and neighbourhood reports helped households decide when to reorder. Archived. |
-| [NBA Oracle](https://github.com/aryanraokulkarni03-a11y/nba-oracle) | How to replay a forecast against frozen inputs and separate simulated results from real outcomes. |
-| [EverythingDIY](https://github.com/aryanraokulkarni03-a11y/everythingdiy) | An illustrated build-guide skill for Claude, packaged as a downloadable release. |
+| [CylinderCheck](https://github.com/aryanraokulkarni03-a11y/CylinderCheck) | How booking dates and neighbourhood reports helped households decide when to reorder. Archived. |
+| [NBA Oracle](https://github.com/aryanraokulkarni03-a11y/NBA-Oracle) | How to replay a forecast against frozen inputs and separate simulated results from real outcomes. |
+| [EverythingDIY](https://github.com/aryanraokulkarni03-a11y/EverythingDIY) | An illustrated build-guide skill for Claude, packaged as a downloadable release. |
 
 ## More work
 
-- **Applied AI** · [DentPulse AI](https://github.com/aryanraokulkarni03-a11y/dentpulse-ai) connects WhatsApp enquiries to a clinic’s follow-up list. [SaaS Opportunity Intelligence Engine](https://github.com/aryanraokulkarni03-a11y/saas-opportunity-intelligence-engine) ranks product ideas for further research.
-- **Real-time systems** · Team Luna’s EdgeWake connects an [audio service](https://github.com/aryanraokulkarni03-a11y/edgewake-asr-server) to a [dashboard](https://github.com/aryanraokulkarni03-a11y/edgewake-dashboard). I worked on the telemetry that turns device readings into a waveform.
-- **University projects** · [SkillSync](https://github.com/aryanraokulkarni03-a11y/skillsync) explores reciprocal skill matching. [Lost and Found](https://github.com/aryanraokulkarni03-a11y/campus-lost-and-found) shows how Java services handle claims and returns.
+- **Applied AI** · [DentPulse AI](https://github.com/aryanraokulkarni03-a11y/DentPulse-AI) connects WhatsApp enquiries to a clinic’s follow-up list. [SaaS Opportunity Intelligence Engine](https://github.com/aryanraokulkarni03-a11y/SaaS-Opportunity-Intelligence-Engine) ranks product ideas for further research.
+- **Real-time systems** · Team Luna’s [Edge-Wake ASR Server](https://github.com/aryanraokulkarni03-a11y/Edge-Wake-ASR-Server) connects to the [Edge-Wake Dashboard](https://github.com/aryanraokulkarni03-a11y/Edge-Wake-Dashboard). I worked on the telemetry that turns device readings into a waveform.
+- **University projects** · [SkillSync](https://github.com/aryanraokulkarni03-a11y/SkillSync) explores reciprocal skill matching. [Lost and Found Management](https://github.com/aryanraokulkarni03-a11y/Lost-and-Found-Management) shows how Java services handle claims and returns.
